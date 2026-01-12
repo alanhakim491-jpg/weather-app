@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A.M.H Weather</title>
+    <link rel="icon" type="image/png" href="icons8-thermometer-96.png">
+    <link rel="stylesheet" href="weather-app_styles.css">
+    <script src="weather-app_script.js" defer></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div id="bckg-image" class="h-screen w-screen"></div>
+    <main class="flex flex-col justify-center items-center h-screen w-screen absolute top-0 left-0">
+        <div class="h-4/6 w-2/4 mb-16 bg-slate-300 bg-opacity-60 rounded-lg shadow-lg p-6 flex flex-col justify-between">
+            <div class="text-center">
+                <div class="the-title flex justify-center mb-3 gap-4">
+                    <h1 class="text-4xl text-[#00796b] font-bold mb-4 bg-gradient-to-r from-emerald-600 via-[#00796b] to-green-700 bg-clip-text text-transparent">A.M.H Weather</h1>
+                    <h1 class="text-4xl font-bold">☀️☁️🌧️</h1>
+                </div>
+                <input id="city-input" type="text" placeholder="Enter city name" class="p-2 text-black rounded border-2 border-blue-500 w-2/3 shadow-lg caret-blue-500 focus:ring-2 focus:ring-blue-300 focus:border-blue-500 transition duration-300 ease-in-ease-out">
+                <button id="get-weather-btn" class="ml-2 p-3 text-white rounded shadow-lg hover:translate-x-1 transition duration-300 ease-in-ease-out bg-gradient-to-r from-green-600 via-[#00796b] to-green-900">Get Weather</button>
+            </div>
+            <div id="weather-result" class="m-auto text-center text-black"></div>
+            <div class="the-bottom flex flex-row justify-between items-center">
+                <h2 class="mt-3 bg-gradient-to-r from-stone-100 via-neutral-300 to-neutral-200 bg-clip-text text-transparent">Created by Alan M. Hakim</h2>
+                <div class="flex flex-row items-center gap-4">
+                    <button id="refresh-btn" class="mt-4 p-3 px-6 bg-blue-600 text-white rounded shadow-lg hover:bg-blue-700 transition-all duration-500 shadow-md">Refresh</button>
+                    <div class="temp-buttons flex flex-row relative items-center mt-4"> 
+                        <button id="celsius-btn" class="block w-full text-center p-3 bg-red-600 rounded-l shadow-lg hover:bg-slate-600 transition-all duration-500 shadow-md">°C</button>
+                        <button id="fahrenheit-btn" class="block w-full text-center p-3 bg-red-600 border-l-2 border-slate-300 rounded-r shadow-lg hover:bg-slate-600 transition-all duration-500 shadow-md">°F</button>   
+                    </div>
+                </div>    
+            </div>
+        </div>       
+    </main>   
+</body>
+</html>
